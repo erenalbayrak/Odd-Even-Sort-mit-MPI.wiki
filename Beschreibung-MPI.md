@@ -3,3 +3,5 @@
 * Each process is assigned a rank, which uniquely identifies that process.
 * Communicators permits communication among different MPI processes. Each communicator representations a self-contained communication space for some set of MPI processes. Any of the processes in that communicator can exchange messages with any other process in that communicator, without fear of those messages colliding with any messages being transmitted on a different communicator. MPI programs often use several different communicators for different task.
 * From the initial two communicators, world and self, the user (or other libraries build on top of MPI) can create their own communicators, either by cloning a communicator (which produces a communicator with the same processes, same ranks, but a separate communicator space) or by selecting subgroups of those processes.
+
+Quelle: http://www.osl.iu.edu/research/mpi.net/documentation/tutorial/
