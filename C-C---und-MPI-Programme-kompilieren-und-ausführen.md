@@ -1,8 +1,14 @@
 Normales C-Programm kompilieren: 
 > gcc name.c -o name
 
-MPI-Programm kompilieren:        
+C++-Programm kompilieren:
+> g++ code.c
+
+MPI-Programm kompilieren im C-Code:        
 > mpicc OddEven_V2.c -o OddEven_V2
+
+MPI-Programm kompilieren im C++-Code
+> mpic++ your_code_file.c
 
 Ausführen C-Programm:   
 > ./name
